@@ -8,7 +8,7 @@ Would like to give credit to:
 
 Emil Persson, aka Humus. http://www.humus.name for the winter skyboxes (particularly the Forest set) found at https://opengameart.org/content/winter-skyboxes.
 
-Also Zachery “skiingpenguins” Slocum of http://www.freezurbern.com (and [opengameart](https://opengameart.org) user Calinou who uploaded) for skiingpenguins' skybox pack. I'm using penguins(26) in particular, renaming the files to negx format.
+Also Zachery “skiingpenguins” Slocum of http://www.freezurbern.com (and [opengameart](https://opengameart.org) user Calinou who uploaded) for skiingpenguins' skybox pack. I'm using penguins(26) aka overcast in particular, renaming the files to negx format.
 
 Mad thanks to xdsopl of https://github.com/xdsopl/webgl/blob/master/cubemap.html for that skybox implementation. Your repository/program was the best teaching tool for cubemap that I could find online by far.
 
