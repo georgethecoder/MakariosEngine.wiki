@@ -16,4 +16,6 @@ Mad thanks to xdsopl of https://github.com/xdsopl/webgl/blob/master/cubemap.html
 
 [http://www.blackpawn.com/texts/pointinpoly/default.html](http://www.blackpawn.com/texts/pointinpoly/default.html) and [https://koozdra.wordpress.com/2012/06/27/javascript-is-point-in-triangle/](https://koozdra.wordpress.com/2012/06/27/javascript-is-point-in-triangle/)  for math on finding what triangle a user clicked on.
 
+Much thanks due to https://webglfundamentals.org/ for being an all around great guide. Not just fundamentals, but all of the essentials.
+
 And of course github for letting me have this here!
